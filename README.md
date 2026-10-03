@@ -2,13 +2,18 @@
 
 > **Read-only archive of released versions of fastchen/flarum-fancybox.** Not for installation: use [Packagist](https://packagist.org/packages/fastchen/flarum-fancybox) or the [upstream repository](https://github.com/FastChen/flarum-ext-fancybox).
 
-**0** versions archived · Latest: [`v1.0.5`](https://github.com/flarchive/fastchen-flarum-fancybox/tree/archive/v1.0.5) · License: `MIT` · Flarum: `^1.0`
+**6** versions archived · Latest: [`v1.0.5`](https://github.com/flarchive/fastchen-flarum-fancybox/tree/archive/v1.0.5) · License: `MIT` · Flarum: `^1.0`
 
 ## Archived Versions
 
 | Version | Released | Flarum | Source |
 |---|---|---|---|
-| — | — | — | — |
+| `v1.0.0` | 2026-05-12 | `^1.0` | [Browse](https://github.com/flarchive/fastchen-flarum-fancybox/tree/archive/v1.0.0) |
+| `v1.0.1` | 2026-05-13 | `^1.0` | [Browse](https://github.com/flarchive/fastchen-flarum-fancybox/tree/archive/v1.0.1) |
+| `v1.0.2` | 2026-05-14 | `^1.0` | [Browse](https://github.com/flarchive/fastchen-flarum-fancybox/tree/archive/v1.0.2) |
+| `v1.0.3` | 2026-05-18 | `^1.0` | [Browse](https://github.com/flarchive/fastchen-flarum-fancybox/tree/archive/v1.0.3) |
+| `v1.0.4` | 2026-08-31 | `^1.0` | [Browse](https://github.com/flarchive/fastchen-flarum-fancybox/tree/archive/v1.0.4) |
+| `v1.0.5` | 2026-08-31 | `^1.0` | [Browse](https://github.com/flarchive/fastchen-flarum-fancybox/tree/archive/v1.0.5) |
 
 Catalog entry: [packages/fastchen-flarum-fancybox.json](https://github.com/flarchive/archive-index/blob/main/packages/fastchen-flarum-fancybox.json)
 
