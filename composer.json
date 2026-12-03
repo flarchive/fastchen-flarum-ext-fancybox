@@ -1,0 +1,45 @@
+{
+    "name": "fastchen/flarum-fancybox",
+    "description": "Fancybox v6 for flarum 2.x",
+    "keywords": [
+        "flarum"
+    ],
+    "type": "flarum-extension",
+    "license": "MIT",
+    "require": {
+        "flarum/core": "^2.0"
+    },
+    "authors": [
+        {
+            "name": "FastChen",
+            "email": "fastchen@nullcraft.org",
+            "role": "Developer"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/fastchen/issues",
+        "source": "https://github.com/FastChen/flarum-ext-fancybox/"
+    },
+    "homepage": "https://nullcraft.org/",
+    "funding": [
+        {
+            "type": "website",
+            "url": "https://docs.nullcraft.org/donate"
+        }
+    ],
+    "extra": {
+        "flarum-extension": {
+            "title": "Fancybox",
+            "icon": {
+                "name": "fas fa-photo-video",
+                "backgroundColor": "#2BC2A6",
+                "color": "#fff"
+            }
+        }
+    },
+    "autoload": {
+        "psr-4": {
+            "FastChen\\Fancybox\\": "src/"
+        }
+    }
+}

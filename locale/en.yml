@@ -1,0 +1,22 @@
+fastchen-fancybox:
+  # For more details on the format
+  # Checkout https://docs.flarum.org/2.x/extend/i18n/#appendix-a-standard-key-format
+  admin:
+
+  forum:
+    fancybox:
+      prev: "Previous"
+      next: "Next"
+      zoom_in: "Zoom in"
+      zoom_out: "Zoom out"
+      toggle_full: "Toggle zoom level"
+      rotate_ccw: "Rotate counterclockwise"
+      rotate_cw: "Rotate clockwise"
+      flip_x: "Filp horizontally"
+      flip_y: "Filp vertically"
+      reset: "Reset"
+      toggle_autoplay: "Autoplay"
+      toggle_fullscreen: "Toggle fullscreen mode"
+      toggle_thumbs: "Toggle thumbnails"
+      close: "Close"
+      image_error: "This image couldn't be loaded. \n Please try again later."
